@@ -9,3 +9,9 @@ Este proyecto surge de la necesidad de comprender y gestionar adecuadamente el u
 La escasez presentada en la ciudad de Bogotá durante el año 2024 evidenció la urgencia de tomar medidas para reducir nuestro impacto sobre las fuentes hídricas. Esta situación llevó a implementar restricciones como racionamientos por zonas, límites máximos de consumo e incluso multas por exceder dichos topes.
 
 Con este proyecto buscamos demostrar que, mediante tecnologías modernas y conocimientos básicos de electrónica, es posible desarrollar una solución que contribuya a evitar el desperdicio de agua. La intención es actuar de manera preventiva y no esperar a escenarios críticos —como el denominado “día cero”— en los que las medidas de ahorro tendrían que ser mucho más estrictas para garantizar el suministro de la ciudad.
+
+## Palabras Claves:
+* Agua
+* Ahorro
+* sistema inteligente
+
