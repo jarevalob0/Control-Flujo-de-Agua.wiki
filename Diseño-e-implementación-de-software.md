@@ -16,6 +16,10 @@ https://github.com/jarevalob0/Control-Flujo-de-Agua/blob/main/prueba%20component
 
 https://github.com/jarevalob0/Control-Flujo-de-Agua/blob/main/prueba%20componentes%20codigo/prueba%20sensor%20flujo.txt
 
+**Código conectado a Blynk (IOT)**
+
+https://github.com/jarevalob0/Control-Flujo-de-Agua/blob/main/CODIGO-ESP32D.py
+
 
 
 
