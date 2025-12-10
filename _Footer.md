@@ -13,5 +13,7 @@ Con este proyecto buscamos demostrar que, mediante tecnologías modernas y conoc
 ## Palabras Claves:
 * Agua
 * Ahorro
-* sistema inteligente
+* sistema int
+<img width="600" height="200" alt="banner hydrosense" src="https://github.com/user-attachments/assets/5c3805e1-8208-471d-80c6-e3ca13568f6b" />
+eligente
 
