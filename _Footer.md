@@ -1,8 +1,8 @@
 ## Integrantes
-* Samuel Casallas: 
-* Victor Ortiz:
-* Gabriel Alamo: galamo@unal.edu.co
-* Juan Diego Arevalo:
+* Samuel Casallas
+* Victor Ortiz
+* Gabriel Alamo 
+* Juan Diego Arevalo
 ## Introducción
 Este proyecto surge de la necesidad de comprender y gestionar adecuadamente el uso del agua, un recurso cada vez más escaso y cuyo consumo diario solemos subestimar en actividades cotidianas como el baño, la limpieza del hogar o el lavado de vehículos.
 
