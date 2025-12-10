@@ -16,9 +16,9 @@ Desarrollar un sistema tecnológico que permita monitorear, gestionar y optimiza
 
 * Validar el sistema mediante pruebas en escenarios reales, evaluando su precisión, facilidad de uso e impacto en la reducción del consumo.
 
-**## Alcance**
+**Alcance**
 El prototipo fue concebido inicialmente para controlar el uso del agua en negocios de alto consumo, como los lavaderos de autos. Sin embargo, al integrar un sistema inteligente que permite seleccionar el tipo de agua, definir la cantidad a utilizar y recibir alertas por exceso de consumo o posibles fugas, identificamos que su aplicación puede extenderse a otros escenarios. Entre ellos se incluyen sistemas de riego automatizados, uso doméstico, procesos industriales que requieren control hídrico, lavado de fachadas mediante drones, limpieza de espacios públicos, así como lavado de vehículos de construcción, transporte público y camiones de recolección de residuos. De esta manera, el prototipo demuestra un alto potencial de adaptación a diversos contextos donde se requiera un manejo eficiente y automatizado del agua.
 
-**# Cronograma**
+**Cronograma**
 
 <img width="1172" height="560" alt="cronograma" src="https://github.com/user-attachments/assets/27de607e-68c5-471e-9fae-275cf8af4126" />
