@@ -14,6 +14,11 @@ Con este proyecto buscamos demostrar que, mediante tecnologías modernas y conoc
 * Agua
 * Ahorro
 * sistema inteligente
+## poster 
+
+[Caudalimetro Proyecto.pdf](https://github.com/user-attachments/files/24089985/Caudalimetro.Proyecto.pdf)
+
+## Banner de implementacion del proyecto
 <img width="600" height="200" alt="banner hydrosense" src="https://github.com/user-attachments/assets/5c3805e1-8208-471d-80c6-e3ca13568f6b" />
 
 
