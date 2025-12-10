@@ -1,0 +1,2 @@
+## Problemática
+En Bogotá durante el año 2024 sufrio de el fenómeno del niño lo que llevo a la ciudad tomar medidas para hacer frente a la escaces del agua, los niveles de los embalses estuvieron en minimos historicos lo que causo problemas en la distribucion del agua a los habitantes de la ciudad. 
