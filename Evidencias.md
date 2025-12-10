@@ -1,0 +1,1 @@
+todo lo relacionado al montaje errores y fallas
