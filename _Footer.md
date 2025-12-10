@@ -1,6 +1,6 @@
 ## Integrantes
-Samuel Casallas: 
-Victor Ortiz:
-Gabriel Alamo: galamo@unal.edu.co
-Juan Diego Arevalo:
+* Samuel Casallas: 
+* Victor Ortiz:
+* Gabriel Alamo: galamo@unal.edu.co
+* Juan Diego Arevalo:
 ## Introducccion
