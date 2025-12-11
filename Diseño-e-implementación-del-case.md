@@ -7,6 +7,7 @@ Este es el boceto que se hizo para después trabajar el diseño en blender
 
 ## diseño en blender
 Se utilizo blender para modelar y diseñar el case en 3d
+
 <img width="490" height="313" alt="image" src="https://github.com/user-attachments/assets/aef208d6-1a22-44d8-9bd9-001aa350e50b" />
 <img width="490" height="313" alt="image" src="https://github.com/user-attachments/assets/303ff081-a85d-41bc-b29f-948d6ffc0f06" />
 
