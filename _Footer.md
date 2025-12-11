@@ -15,7 +15,8 @@ Con este proyecto buscamos demostrar que, mediante tecnologías modernas y conoc
 * Ahorro
 * sistema inteligente
 ## poster 
-![Hydrosense_Poster_page-0001 (1)](https://github.com/user-attachments/assets/14df1c48-ee66-4835-96f2-1444d322882e)
+
+![Hydrosense_Poster_page-0001 (3)](https://github.com/user-attachments/assets/d798d2c9-d3cd-4fbf-bcdf-b8065211d729)
 
 
 
