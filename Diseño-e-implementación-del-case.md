@@ -18,6 +18,7 @@ acá se muestra como se visualiza el diseño para impresión en 3d
 <img width="490" height="313" alt="image" src="https://github.com/user-attachments/assets/a69660ce-a032-45ec-87c4-ab156a17b461" />
 <img width="490" height="313" alt="image" src="https://github.com/user-attachments/assets/1111dc05-ba7b-4906-85fa-8a2eca78db87" />
 
+<img width="490" height="313" alt="image" src="https://github.com/user-attachments/assets/f6345ebc-d9c9-4dfd-8395-5116ccdd2ba5" />
 
 
 
